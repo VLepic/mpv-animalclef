@@ -1,0 +1,11 @@
+{
+  "ref": 58883201,
+  "fileName": "submission_unordered_spots.csv",
+  "date": "2026-11-25T11:09:33.860000",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.60948",
+  "baseline_submission_id": 58825368,
+  "baseline_public_score": "0.60948",
+  "public_delta": "0.00000",
+  "downloaded_sha256": "15b3e495e52763add6862659060993a384b13e193a248d4396f57907075589b9"
+}

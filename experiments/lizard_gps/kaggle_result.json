@@ -1,0 +1,11 @@
+{
+  "ref": 58882161,
+  "fileName": "submission_lizard_gps.csv",
+  "date": "2026-11-25T10:45:37.593000",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.76448",
+  "baseline_submission_id": 58881112,
+  "baseline_public_score": "0.76675",
+  "public_delta": "-0.00227",
+  "downloaded_sha256": "1d948ff9c3a1351a91759436b57e0b5e8144afe817ebc064d0f2107c7ceeda42"
+}

@@ -1,0 +1,5 @@
+# Přepočet mločí soutěžní metody na dvou označených sestavách
+
+Pro dvě předem určené 689snímkové sestavy z pokusu 109 obnovíme reprezentanty HDBSCAN, slučování podle shod stejného pohledu a oblasti MiewID podle původního HSU. Zkontrolujeme párovou shodu s archivem na holdoutu a v soutěži a s prvním krokem 109 na obou panelech. Potom aplikujeme původní veto teček, obrazovou kontrolu 49, dělení kresby 63 a opakované dělení 107. U 49 a 63 vymezí učení a kalibraci opačné identity z předem uloženého rozpisu 109. Původní HSU a extraktory zůstanou v produkčním nastavení, někteří měření jedinci byli v jejich galerii. Uvedeme také ARI jedinců mimo galerii.
+
+Přeskupení 140 zopakujeme se stejnými uloženými adaptéry, prahy a volbou operace. Změnu ARI změříme vždy proti novému výchozímu rozdělení, také na původním 384snímkovém holdoutu. Výběr výsledku společný pro nové odevzdání vyžaduje zisk na obou celých panelech a na původním holdoutu. Při neúplné obnově jednotlivé mezivýsledky výslovně označíme.

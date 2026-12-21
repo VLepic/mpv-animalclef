@@ -1,0 +1,7 @@
+# Dělení skupin po posledním sloučení rysů
+
+Při výběru sloučení k vrácení jsme hodnotili vztahy mezi všemi fotkami obou částí. Na 610 kalibračních fotkách bylo nejlepší dosažené zlepšení ARI přibližně 0,000011. Pocházelo z odstranění jediného chybně spojeného páru. Žádná ze čtyř variant neprokázala přínos ve dvou kalibračních skupinách při požadované přesnosti. Modely tak zachovaly původní přiřazení u všech 946 soutěžních rysích snímků. `calibration.csv` · `thresholds.json`
+
+Celou soutěžní metodu HSU s posledním krokem HardNet jsme znovu spočítali pro 479 fotek 15 trénovacích jedinců a 610 fotek 13 jiných kalibračních jedinců. Vzniklo 97 a 200 konečných skupin. Vývojové sady mají jiné identity než panel 946. Část jejich fotografií byla v galerii pro dotrénování embeddingů. Grafy jsme rekonstruovali samostatně, aby příklady odpovídaly skutečnému rozhodování při sloučení skupin. `dev_photos.csv` · [Výpočet vývojových skupin](../lynx_development_parents.py)
+
+Změřili jsme průměrnou a maximální podporu napříč oběma částmi pomocí celých embeddingů a varianty s lokální kresbou srsti. V kalibraci vzniklo 61 možných hranic ve 42 skupinách, na panelu 946 jich bylo 66 v 55 skupinách a v soutěži 59 v 55 skupinách. V kalibraci patřilo 99,1 % původně spojených párů stejnému rysovi. Na panelu 946 to bylo 46,0 %. Tento rozdíl omezuje přenos rozhodovacího prahu. `boundaries.csv` · `evaluation.csv` · [Protokol](protokol.md) · [Výpočet](../lynx_merge_compatibility.py)

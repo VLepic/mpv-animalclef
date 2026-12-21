@@ -1,0 +1,23 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+numpy<3
+pandas<4
+scipy<2
+scikit-learn<2
+Pillow
+opencv-python
+matplotlib
+seaborn
+timm
+transformers<6
+wildlife-tools @ https://github.com/WildlifeDatasets/wildlife-tools/archive/31d6016fe197c6a3092ca7179dfed102bb526815.zip
+wildlife-datasets
+kaggle
+jupyterlab<5
+ipykernel
+nbclient
+tensorboard
+pytest
+ruff

@@ -1,0 +1,7 @@
+# Nové přirozené skupiny pro rezervní rozdělení želv mezi roky
+
+Zafixované pravidlo 97 oddělí jedinou fotografii z jednoho roku od jednoho až tří snímků z druhého roku. Rozdělení vyžaduje absenci všech vztahů mezi roky ve druhém HardNetu, samostatném obrazovém modelu i modelu s kalendářem. V soutěži jde o čtyři skupiny a osm vztahů, na původních pěti panelech bylo správně osm z osmi dohromady. V souboru soutěžních řezů a ve dvou samostatných kontrolních částech 97 ověříme reprodukci přímo ze tří přiřazení.
+
+Poprvé tento přesný výběr změříme na čtyřech sezónních panelech z 124 a 125 a na čtyřech panelech 169 včetně dvou směsí se soutěžními fotkami. Sezónní pravděpodobnosti zrekonstruujeme z archivovaných učících vzorků modelů jednotlivých panelů a jejich zvolených prahů. Ve všech případech znovu obnovíme po jednotlivých párech shodu s uloženou predikcí 75. Vyhodnotíme i variantu s požadavkem jen HardNetu ze stejného rozsahu velikostí jako kontrolu. Uvedeme zachování skutečných vztahů, správné odstranění různých zvířat, jedinečné změněné snímky a změnu ARI. Ve směsích má hodnotitelný pár známé oba konce.
+
+Pro posun rezervy nestačí zopakování původních osmi dvojic. Na přírodních označených nových vstupech má dojít ke správné opravě u více než jediné skupiny, alespoň 95 % jedinečných odstraněných párů má patřit různým zvířatům a na žádném úplném panelu nesmí ARI klesnout. U skutečných změn zkontrolujeme, jak se známé konce chovají při změně okolních soutěžních fotek. Všechny výsledky budeme posuzovat zvlášť proti výchozí metodě před i po 75.

@@ -1,0 +1,7 @@
+# Nové shlukování jednotlivých pohledů podle maskovaného MiewID a skvrn
+
+Po slabém přenosu celého těla mezi pohledy vyzkoušíme odlišný úkol. Adaptér se bude učit rozpoznávat různé fotografie téhož mloka ze stejného pohledu. V dávkách budou obtížná jiná zvířata ze stejné orientace a u opakovaných snímků dostanou přednost různé dny. Vedle obou identitních přenosů 138 přidáme původní rozdělení 49 se 384 odloženými snímky. Třetí rozdělení umožňuje posoudit zásah přímo proti kompletnímu reprodukovanému soutěžnímu postupu s plánovanými úpravami 107.
+
+Párová regrese bude používat samostatné modely pro hřbet a pravý bok. Kontroly porovnají samotný obraz, samotné místní shody pigmentových skvrn, kombinaci obou a přínos nového adaptéru v této kombinaci. Hodnotíme všechny dvojice příslušného pohledu. Všechny obrazové reprezentace dostanou stejné informace o datu. Pro každý pohled vznikne strom průměrných vazeb. Prahy zvolíme na odloučených identitách podle ARI daného pohledu, poté obnovíme původní spoje mezi pohledy. Také porovnáme variantu omezenou na doplňování nebo pouze na dělení původních skupin. Pro výběr režimu na kalibraci znovu spočteme výchozí hustotní skupiny na kalibračních fotkách.
+
+Za rezervní pokus lze vybrat variantu, která zlepší ARI na obou kompletních polovinách 109 i na původním kompletním holdoutu 107. Využití LoRA má přinést navíc zisk proti stejné kombinaci bez adaptéru v průměru přes všechny tři přenosy. Na soutěži posoudíme shodu tří modelů a rozsah změn vůči odloženým fotkám. Výsledek bez dostatečného přenosu zůstane místní.

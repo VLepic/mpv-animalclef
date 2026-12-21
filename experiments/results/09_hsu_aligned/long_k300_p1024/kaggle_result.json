@@ -1,0 +1,11 @@
+{
+  "submission_id": 58555711,
+  "submission_sha256": "dbaa1d7a9b80b48ba74f1eb3e71c00eee249ed31df07403f2f2845d3b9a8a065",
+  "previous_best_id": 58532464,
+  "previous_best_score": "0.60411",
+  "status": "SubmissionStatus.COMPLETE",
+  "public_score": "0.54651",
+  "api_date": "2026-11-19T10:30:39.733000",
+  "public_delta": "-0.05760",
+  "downloaded_file_hash_verified": true
+}

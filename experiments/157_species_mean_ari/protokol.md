@@ -1,0 +1,7 @@
+# Vyhodnocení pěti naplánovaných změn podle druhového průměru ARI
+
+Organizátoři původního AnimalCLEF 2026 v oddílu 2.2 popisují samostatný výpočet ARI na každém datasetu a jejich aritmetický průměr. Popis školní soutěže získaný přes Kaggle API uvádí ARI, způsob agregace dále nerozvádí. Pro plánování vezmeme druhový průměr jako hlavní místní metriku. Pro změnu jediného druhu je přesný příspěvek jedna čtvrtina rozdílu jeho ARI. Výsledky nad jedinou spojenou maticí párů uchováme jako vedlejší citlivost. [Zpráva organizátorů, str. 4](https://ceur-ws.org/Vol-4283/paper316.pdf#page=4) · [Školní soutěž](https://www.kaggle.com/competitions/animal-clef-26-zcu-fav/overview)
+
+Přepočteme želvy 75, rysy 84, mloky 107, rysy 135 a mloky 146. U 135 a 146 porovnáme obě dostupné předchozí varianty téhož druhu. Uvedeme výsledky celých označených panelů a rozmezí při nezávislém výběru poloviny snímků nebo poloviny identit. Pro každou sestavu použijeme pevné predikce, odloženou pravdu a 256 dělení každého typu. Zaznamenáme i druhou, doplňkovou polovinu každého výběru. Model se nově neučí. Sestavy se mohou překrývat. Rozdělení zveřejněných bodů školního serveru není známo.
+
+Na dvou historických odevzdáních zkontrolujeme, kolik předpovězených párů se skutečně měnilo ve všech 2 409 řádcích. Na náhodných polovinách jejich pevných predikcí porovnáme maximální velikost poklesu společného ARI po jedné nově chybné vazbě s naměřenou změnou. Historickou odpověď použijeme k ověření měřítka metriky. Skryté štítky školní soutěže z ní neodvozujeme.

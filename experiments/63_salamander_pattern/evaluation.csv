@@ -1,0 +1,13 @@
+variant,role,stage,groups,added,removed,ari,correct_added,wrong_removed,beneficiaries
+embeddings,eval,base,228,0,0,0.46381524244158695,0.0,0.0,0.0
+embeddings,eval,split,236,0,19,0.4651327109951039,0.0,15.0,18.0
+embeddings,eval,repaired,234,5,19,0.4618210212806679,0.0,15.0,18.0
+embeddings,test,base,413,0,0,,,,
+embeddings,test,split,422,0,16,,,,
+embeddings,test,repaired,417,10,16,,,,
+pattern,eval,base,228,0,0,0.46381524244158695,0.0,0.0,0.0
+pattern,eval,split,237,0,19,0.4764526536195461,0.0,19.0,20.0
+pattern,eval,repaired,235,5,19,0.47306235765078447,0.0,19.0,20.0
+pattern,test,base,413,0,0,,,,
+pattern,test,split,440,0,112,,,,
+pattern,test,repaired,435,11,112,,,,

@@ -1,0 +1,11 @@
+mode,case,decision,reason
+pair,01,UNCERTAIN,"Both have a broad speckled patch and a small oval beside the eye, but B’s arched neck mark has no clear counterpart in A."
+pair,02,UNCERTAIN,"B’s post-eye patch has a deep notch. A shows the patch more dorsally, leaving the corresponding lower edge hard to judge."
+pair,03,CONFIRM,"The lobed, speckled post-eye patch aligns with a wavy neck mark containing a dark dot, followed by a longer bent stripe."
+pair,04,REJECT,"A’s right post-eye patch tapers toward a round eye spot. B’s patch has a deep black notch and a pointed yellow spur on the same visible side."
+pair,05,UNCERTAIN,"Both have an oblong speckled post-eye patch, but A’s small dorsal view leaves the outline of the neighboring neck bar indistinct."
+context,01,SUPPORT,"A2 and A share a broad speckled cheek patch, a curved yellow brow mark and a small yellow oval below the eye."
+context,02,SUPPORT,"B2 and B share the same notch in the lower edge of the speckled cheek patch and the round yellow spot behind it."
+context,03,VETO,"In B2 the speckled cheek patch joins the brow mark through a yellow strip. B shows a clear black gap between them."
+context,04,VETO,"A has a horseshoe-shaped yellow mark across the back between the forelegs. A2 shows separate lengthwise marks with black down the middle there."
+context,05,VETO,"A2 has a continuous wavy yellow stripe along the upper row of the mid-back. A has several short marks separated by black along that same row."

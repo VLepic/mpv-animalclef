@@ -1,0 +1,13 @@
+case,choice,confidence,reason
+1,B,medium,"The gland behind the eye has a blunt rear edge and several staggered rows of fine black dots."
+2,NONE,medium,"Both B and C have a tapered, spotted gland, and the visible pore spacing does little to distinguish them."
+3,C,medium,"The gland narrows toward the eye and widens into a rounded rear end with a diagonal row of dark pores."
+4,NONE,high,"A broad yellow bridge joins the eye spot to the right gland in the query, while all three candidates show a black gap."
+5,NONE,medium,"The query’s right gland has a shallow, uneven lower edge, and no candidate clearly repeats its sequence of indentations."
+6,NONE,medium,"The right gland narrows midway and curves inward at the rear, a contour I cannot trace confidently in any candidate."
+7,C,medium,"Dense pores crowd the broad rear half of the right gland and thin out toward its narrow front."
+8,A,high,"A shows the query’s small yellow spot between the glands, followed by a second isolated spot just behind them."
+9,NONE,medium,"A and C both have a notched gland, but the notch position and adjacent pores give an ambiguous match."
+10,NONE,medium,"The query’s right gland forms a long, narrow strip, while the candidates show broader patches with different outlines."
+11,NONE,medium,"The query’s right gland tapers into a thin yellow tip toward the eye, and none of the candidates clearly shows that tip."
+12,NONE,medium,"The query has a bent, two-lobed yellow mark immediately behind the head, with no clear counterpart in the candidates."

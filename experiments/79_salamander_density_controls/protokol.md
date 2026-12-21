@@ -1,0 +1,5 @@
+# Kontroly dělení středně velkých skupin
+
+Zafixujeme pravidlo experimentu 77 pro skupiny o 5 až 12 snímcích a použijeme jeho dříve uložené výstupy pro obě označené poloviny, společný holdout a soutěž. Před měřením přidáváme dvě kontroly. První nechává pohromadě pouze komponenty propojené alespoň 24 místními shodami D. Druhá rozdělí dvojici jen při souhlasu všech tří variant z pokusu 77. Pro druhou vezmeme komponenty sjednocených hran, aby výsledek tvořil platné shluky. Obě kontroly použijí přesně stejné původní skupiny. U skupin nad 12 fotek zachováme současnou predikci.
+
+Změříme ARI na celém panelu, správně a chybně zrušené dvojice, změny počtu jedinců a rozdíly mezi jednotlivými metodami. Postupně vrátíme každou upravenou skupinu do původního stavu a spočteme nejmenší zbývající přínos. Na každé označené polovině vyhodnotíme také obrazové identity mimo trénovací galerii MiewID. Jde o další řezy stejných dat, výsledky se nesčítají. Obě kontroly slouží k posouzení zdroje a stability zisku. O případném odeslání rozhodneme až v dalších plánovaných oknech.

@@ -1,0 +1,9 @@
+# Rysí shluky podle toku v grafu maskovaného MiewID
+
+Znovu vypočítáme párové pravděpodobnosti modelu 135 v každé samostatně shlukované sestavě. Vizuální shody použijeme jako hrany pro Markovovo shlukování. Přímá dvojice může patřit do stejné komunity i na základě opakovaného toku přes jiné fotografie. Nepoužíváme referenční jména, datum ani pořadí snímků jako příznak.
+
+Pro každý snímek vezmeme 12, 32 nebo 64 nejsilnějších sousedů s pravděpodobností alespoň 0,03. Hrana stačí z kteréhokoli směru, její váha je druhou mocninou pravděpodobnosti. Smyčka na každém snímku má váhu jedna. Sloupcově normalizovaný přechod vždy dvakrát projdeme maticovým součinem, umocníme prvky exponentem 1,25, 1,5, 1,8 nebo 2,1 a znovu normalizujeme. Hmotnost pod 0,0001 odstraníme. Při dosažení změny pod 0,00001 nebo po 80 opakováních přiřadíme snímky přitahujícím vrcholům. Kontrola se stejnou sítí dá všem sousedským hranám jednotkovou váhu a sama si vybere sousedství i exponent.
+
+Parametry vybereme pouze na plné kalibraci a čtyřech dříve znovu shlukovaných kalibračních panelech 156. Sdílejí identity. V každém změříme ARI na všech snímcích a po osmi samostatných výběrech nejvýše 20 fotografií každého jedince ze stejných hotových predikcí. Velikost takto omezené hodnoticí populace ovlivňuje jen měření ARI. Vybereme nejvyšší z menších průměrných přírůstků vůči 135 přes oba způsoby měření. Kontrolou je původní 135, u obou grafů ponecháme pro diagnostiku i nejlepší nastavení při záporném výsledku.
+
+O přípravě soutěžní varianty rozhodnou místní podmínky. Hlavní graf musí překonat 135 v obou úplných sadách velikosti soutěže i u rysů mimo trénovací galerii. Průměr dvou populačně disjunktních sad A a B musí být kladný. Na úplných panelech porovnáme také zisk grafu s jednotkovými hranami a počet párů citlivých na vynechání jednotlivých zvířat. Pokud jsou výsledky souhlasné a metoda změní soutěžní skupiny, dalším krokem bude přenos na odlišnou skladbu soutěžních sousedů.

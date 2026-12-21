@@ -1,0 +1,3 @@
+# Citlivost k horní mezi velikosti zdroje
+
+Po první analýze známých správných přesunů jsme zjistili, že až na jeden případ ležely všechny viditelně dosažitelné čisté přesuny se dvěma stejnobokými svědky na obou stranách ve zdrojích o 31 až 159 fotografiích. Proto ve zvláštním diagnostickém přehrání vypouštíme horní mez 25 fotek zdroje. Přijetí do cíle o 2–12 fotkách, obě veto-podmínky, oba druhy modelů i původní diagnostický 20. percentil a 16 sousedů zachováme. Změříme přesně stejné označené populace i soutěž, bez vyhledávání nového prahu. Tato dodatečná analýza může ukázat dostupnost důkazů nad většími zdroji. Nevstoupí do volby hlavního pravidla.

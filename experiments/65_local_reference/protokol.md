@@ -1,0 +1,9 @@
+# 65 – Galerie podle lokálních bodových shod u mloků
+
+Rozšířená galerie v experimentu 62 se u mloků opírala o embeddingy, které nesplnily požadavek na přesné rozpoznání známých jedinců. Tentokrát doplníme shody SuperPoint/LightGlue přímo na kresbě těla. Počty shod se porovnávají mezi různými galerijními identitami. Všechny obrazové páry mají stejný postup. Doplníme chybějících 327 340 párů označených fotografií. Na testu již existují srovnání proti všem označeným fotkám.
+
+Na syntetických epizodách z fit části oddělíme reference a dotazy. Úplně odstraníme referenční fotky části identit. Společný model dostane výsledky více obrazových měření, kontrolní model pouze embeddingy. Prahy se vybírají na dalších identitách. U již existujících shluků z pokusu 63 ověříme dvě opravy. Malý shluk s jednoznačně a navzájem rozporně určenými členy lze rozdělit, pokud každý člen získal dostatečně přesný hlas. Dvě skupiny lze sloučit, když si jejich přijaté hlasy uvnitř skupiny neodporují a obě mají stejnou galerijní identitu s pokrytím alespoň poloviny členů. Jedno sloučení má přidat nejvýše 36 vztahů.
+
+Na holdoutu vyhodnotíme dostupné označené reference i stresové scénáře s částí známých identit odebranou. U každé varianty změříme změnu ARI proti pokusu 63, dopad na páry a rozložení příznivých oprav mezi jedince. Podstatný zisk musí být patrný ve více otevřených scénářích a na dalších označených dotazech. Rozhodnutí o odevzdání zohlední zbylou denní kvótu a časový plán.
+
+Před dokončením párové matice jsme pro označení kandidáta určili nejméně tři kladné ze čtyř smíšených scénářů, průměrný rozdíl ARI aspoň +0,002, kladný průměr na doplňkové sadě a nejméně 80 % příznivých oprav mezi změněnými vazbami na společném holdoutu. Pro případ bez referencí kteréhokoli dotazovaného jedince ponecháváme toleranci −0,002 ARI. Podmínky změříme zvlášť pro dělení a pro kombinaci dělení se slučováním.

@@ -1,0 +1,11 @@
+{
+  "submission_id": 58823353,
+  "status": "SubmissionStatus.COMPLETE",
+  "api_date": "2026-11-24T09:59:08.187000",
+  "public_score": "0.60449",
+  "baseline_submission_id": 58823156,
+  "baseline_public_score": "0.60684",
+  "public_delta": "-0.00235",
+  "downloaded_file_hash_verified": true,
+  "submission_sha256": "da6308f6722643ea9d0acd2ff34e546cd5cc7deaecf85b9c281a10c79c14f0b3"
+}

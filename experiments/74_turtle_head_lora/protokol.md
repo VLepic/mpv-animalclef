@@ -1,0 +1,9 @@
+# Druhový adaptér LoRA přímo na želvích hlavách
+
+Experiment 60 přizpůsobil MegaDescriptor-L-384 na celých segmentovaných zvířatech. Tentokrát stejný postup trénujeme jen na automaticky vyříznuté hlavě. Fit použije 768 fotek až 103 jedinců, výběr epochy a prahů samostatných 384 fotek až 64 jedinců. Skupiny identit jsou oddělené od 37 jedinců společného holdoutu. Uvedeme počty po automatické detekci, každý vynechaný výřez zůstane ve vyhodnocení shluků s dosavadním přiřazením, pokud nemá jinou podloženou vazbu. Stejně posoudíme předtrénovaný encoder bez úpravy vah.
+
+Vyhodnotíme AP získávání párů na hlavách a zachování existujících skupin s možností jednorázového sloučení. Vedle samotné podobnosti hlav změříme i průměr s původním zmrazeným embeddingem na segmentovaném těle. Mezi těmito dvěma přímými skóre pro každý encoder vybere ladicí sada. Mez přímého důkazu musí v ladění splnit přesnost alespoň 99 % při nejméně osmi správných párech. Sloučení připustí nejvýše 36 nových vztahů a mezi dvěma vícečlennými skupinami potřebuje dvě přímé shody s odlišnými fotkami na každé straně. Předem určená užší varianta navíc vyžaduje souhlas sezónního modelu z experimentu 71.
+
+Porovnáme zmrazené a upravené hlavy na stejných snímcích proti reálné metodě odevzdání 59704689, včetně odložených sezón 2019–2020 a 2021–2022. K přihlášení do dalšího okna potřebujeme zlepšení na společné sadě, přenos přes novější sezóny, podložené změny u více jedinců a změnu predikcí na soutěžních fotkách. Výsledky z let 2019–2022 nejsou časově oddělené od tréninku tohoto adaptéru. Zde ověřují nové identity v odpovídajících sezónách.
+
+Z obou podobností vybereme tu, která u daného encoderu při požadované přesnosti zachytí více správných párů. Při shodě rozhodne vyšší AP. Průměr dvou embeddingových podobností používá shodné váhy. Všechny varianty vyžadují dostupnou masku obou hlav.

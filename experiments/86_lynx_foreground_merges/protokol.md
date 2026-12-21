@@ -1,0 +1,11 @@
+# Která sloučení rysů podpírá pouze pozadí?
+
+Původní HSU a poslední sloučení HardNet používají počty shod SIFT/LightGlue na celé fotce. Úspěšná shoda se může týkat i stromů, oplocení či jiného okolí. Na nových panelech 84 některá velká sloučení zhoršila ARI. Toto pozorování motivovalo pokus. Pravé soutěžní identity nejsou známé.
+
+Z původních částí po HDBSCAN zrekonstruujeme přechody přes reprezentanty ve fázi A, přímé a zrcadlené shody ve fázi B a poslední sloučení podle LightGlue a HardNet. Použijeme reálné kvalifikované obrazové páry a ve výpočetním grafu ponecháme jen takové, které ve zmíněné fázi spojovaly dvě do té doby různé části a jejichž konce po této fázi skutečně byly spolu. To zahrnuje redundantní spojení mezi týmiž částmi. Před měřením ověříme reprodukci všech párových vztahů bez zásahu po každé fázi.
+
+Pro příslušné dvojice zopakujeme párování s původními body a vahami LightGlue. Masku SAM přeneseme do stejného čtvercového obrazu 512 × 512 včetně zrcadlení. Bod alespoň dva pixely uvnitř masky se počítá pro pokrytí zvířete. Za možné zvířecí korespondence počítáme i body do tří pixelů od masky. Tyto šířky odpovídají obrazu po zmenšení. Bez platné původní segmentace spojení zachováme. Zkontrolujeme počet reprodukovaných shod proti archivu.
+
+Pevné pravidlo může zahodit přímý obrazový důkaz, pokud je na každém zvířeti alespoň 12 vnitřních bodů, alespoň 20 korespondencí a 80 % všech shod leží na obou stranách mimo rozšířenou masku a nanejvýš jedna korespondence spojuje rozšířené masky. V závěrečném kroku respektujeme samostatný kladný výsledek HardNet na srsti. Druhá, přísnější varianta navíc vyžaduje podobnost obou celkových embeddingů v dolní čtvrtině podobností známých shod. Kvartily změříme na identitách 43 pro učení a kalibraci, odděleně podle kombinace pohledů a s vyrovnanou vahou rysů. Prahy se nevybírají z výsledků 84. Zachováme také kontrolu s působením jen na poslední sloučení.
+
+Vyhodnotíme počet odmítnutých důkazů, skutečně přerušené páry po zohlednění dalších spojnic, jejich pravdivost a celkové ARI na holdoutu a panelech 84. U soutěže uvedeme počty změn a velikosti skupin. Výsledek bez přenosu na skutečná, více než jednomu jedinci prospívající rozhodnutí zůstane místní.

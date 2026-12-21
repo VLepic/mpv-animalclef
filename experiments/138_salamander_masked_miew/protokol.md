@@ -1,0 +1,9 @@
+# MiewID na maskovaném těle mloka při změně pohledu
+
+Použijeme dva identitně oddělené panely po 689 fotografiích z měření 109. Experiment zopakujeme v obou směrech. Uvnitř učícího panelu vybereme podle identit dvě třetiny pro trénink adaptéru a párového modelu a zbytek pro kalibraci přijímání skupin. Výsledný práh ověříme na celém druhém panelu. Pro soutěž budou způsobilá jen shodná sloučení obou takto vytvořených modelů.
+
+Vyzkoušíme neupravený snímek, výřez, samotné zvíře a okolí se zakrytým zvířetem. Původní MiewID pochází z obrazové větve 08. Samostatnou LoRA do závěrečné konvoluce před GeM budeme trénovat na skutečných dvojicích stejného zvířete shora a zprava. Fixujeme rank 8, alpha 16, 96 aktualizací a obousměrnou kontrastivní ztrátu. Budeme sledovat samostatnou párovou AP a správného nejbližšího souseda v protějším pohledu, zvlášť pro jedince mimo původní galerii.
+
+Párová regrese bude používat kosinovou podobnost a náskok vůči sousedům v cílovém pohledu. Všechny obrazové varianty porovnáme za stejných podmínek; samostatnou variantou bude přidání známého data pořízení. Ke spojení dvou výchozích skupin porovnáme nejlepší podporu každé jejich fotografie. Připustíme párování čistě hřbetní a čistě pravostranné skupiny, nanejvýš jedno spojení pro každou přítomnou skupinu. Porovnáme vzájemně první skupiny s bipartitním přiřazením s možností ponechat skupinu samostatnou. Na kalibraci zvolíme práh při alespoň 90 % správných přidaných párů a zásahu u tří různých mloků. Vyhodnotíme také chyby nejsilnějších návrhů, pokud takový práh nevznikne.
+
+Do dalšího soutěžního okna může postoupit varianta se zlepšením ARI na obou celých panelech, přesností změněných párů alespoň 90 % na každém, přínosem pro nové jedince, doloženým přírůstkem správných spojení proti kontrole bez adaptéru a shodným soutěžním spojením obou modelů. Rozsah soutěžních sloučení porovnáme s rozsahem správně ověřených příkladů.

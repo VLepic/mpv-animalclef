@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183c34"><title>Fauna · Fotografický atlas</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/icons.css"><link rel="stylesheet" href="/atlas.css"><script defer src="/atlas.js"></script></head>
+<body>
+<div class="shell">
+<aside id="nav">
+  <a class="brand" href="/"><span class="sigil"><i class="ic i-compass"></i></span>Fauna<span class="brand-period">.</span></a>
+  <div class="nav-inner"><div class="section-label">Knihovna</div>
+  <button id="all" class="navbtn chosen"><i class="ic i-images"></i>Všechny fotografie</button>
+  <button id="saved" class="navbtn"><i class="ic i-bookmark"></i>Uložené<span id="savedN"></span></button>
+  <div class="sep"></div><div class="section-label">Druhy</div>
+  <div id="speciesNav"></div></div>
+  <div class="sidefoot"><i class="ic i-database"></i><div><strong>AnimalCLEF 2026</strong><small>Lokální dataset</small></div></div>
+</aside><button id="shade" aria-label="Zavřít menu"></button>
+<div class="maincol">
+<header class="topbar"><button id="hamb" class="icon-btn" aria-label="Otevřít navigaci"><i class="ic i-list"></i></button><div class="crumb">Knihovna<i class="ic i-chevron-right"></i><strong id="crumb">Fotografie</strong></div>
+<label class="search"><i class="ic i-search"></i><input id="search" type="search" placeholder="Hledat ID, jedince nebo shluk…" aria-label="Hledat ID, jedince nebo shluk"><kbd>/</kbd></label></header>
+<main>
+<section class="hero" aria-label="Fotografický atlas"><img id="heroPic" src="/photo/7327?size=1100" alt=""><div class="herofade"></div><div class="hero-title"><div class="eyebrow"><span></span> ANIMALCLEF 2026</div><h1>Fotografický atlas</h1><p id="heroCount">Načítání fotografií…</p></div><button id="heroLink" aria-label="Otevřít titulní fotografii"><i class="ic i-camera"></i> <span id="heroCredit">Mořská želva · #7327</span> <i class="ic i-arrow-up-right"></i></button></section>
+<section class="collection"><div class="gallery-heading"><div><h2 id="title">Všechny fotografie</h2><span id="resultN" class="count" aria-live="polite"></span></div><div class="layout-switch" aria-label="Velikost náhledů"><button id="regular" aria-label="Běžné náhledy" title="Běžné náhledy" aria-pressed="true"><i class="ic i-grid-fill"></i></button><button id="compact" title="Malé náhledy" aria-label="Malé náhledy" aria-pressed="false"><i class="ic i-grid-3x3-gap"></i></button></div></div>
+<div class="toolbar">
+<label class="select"><i class="ic i-collection"></i><select id="split" aria-label="Část datasetu"><option value="">Všechny sady</option><option value="train">Tréninková sada</option><option value="test">Testovací sada</option></select><i class="ic i-chevron-down"></i></label>
+<label class="select"><i class="ic i-eye"></i><select id="view" aria-label="Pohled"></select><i class="ic i-chevron-down"></i></label>
+<label class="select layerpick"><i class="ic i-layers"></i><select id="layer" aria-label="Obrazová vrstva galerie"><option value="original">Originál</option><option value="body">Výřez těla</option><option value="mask">Maska těla</option><option value="spots">Mapa skvrn</option><option value="head">Detail hlavy</option></select><i class="ic i-chevron-down"></i></label>
+<button class="reset" id="clear" hidden>Zrušit filtry</button></div>
+<div id="grid" aria-label="Fotografie" class="grid"></div>
+<div id="empty" hidden><i class="ic i-search"></i><h3>Žádné fotografie</h3><p id="emptyHint"></p></div>
+<div id="pager"><button id="prev" class="outline"><i class="ic i-chevron-left"></i> Předchozí</button><span id="range"></span><button id="next" class="outline">Další <i class="ic i-chevron-right"></i></button></div></section>
+</main></div></div>
+<dialog id="detail"><div class="detailbar"><div><i class="ic i-images"></i> Detail fotografie</div><button id="close" class="icon-btn" aria-label="Zavřít detail"><i class="ic i-x-lg"></i></button></div>
+<div class="detailcols"><div class="viewer"><img id="full" alt=""><div class="viewerbtn"><button id="backImage" aria-label="Předchozí fotografie"><i class="ic i-chevron-left"></i></button><button id="forwardImage" aria-label="Další fotografie"><i class="ic i-chevron-right"></i></button></div></div>
+<div class="details"><div id="detailSpecies" class="eyebrow"></div><h2 id="detailID"></h2><div id="layerbuttons"></div><dl id="meta"></dl><button id="group" class="outline" hidden></button><button id="mark" class="outline"></button><a id="source" class="source" target="_blank" rel="noopener">Otevřít původní soubor <i class="ic i-arrow-up-right"></i></a></div></div></dialog>
+<noscript>Pro vyhledávání a procházení fotografií zapněte JavaScript.</noscript></body></html>

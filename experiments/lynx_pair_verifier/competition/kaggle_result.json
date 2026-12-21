@@ -1,0 +1,11 @@
+{
+  "ref": 58856843,
+  "fileName": "submission_lynx_cosine_top12.csv",
+  "date": "2026-11-25T00:12:01.647000",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.59733",
+  "baseline_submission_id": 58825368,
+  "baseline_public_score": "0.60948",
+  "public_delta": "-0.01215",
+  "downloaded_sha256": "bdc4e3f62d974f0c02f2e97d6ac8e20863d40b609633a6b8c820198b6ff39d37"
+}

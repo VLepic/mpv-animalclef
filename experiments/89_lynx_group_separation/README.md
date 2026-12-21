@@ -1,0 +1,9 @@
+# Rozdíl ve vzhledu mezi dvěma částmi rysí skupiny
+
+Na smíšeném panelu 946 fotek rozdělil model s MiewID a LoRA jednu skupinu. Všech 783 zrušených vztahů patřilo různým rysům a ARI stouplo o 0,00600. Na dřívějším holdoutu stejný postup rozdělil jinou skupinu, kde správně odstranil jen 91 z 396 vztahů a ARI kleslo o 0,02237. Samostatně shlukovaní známí i noví rysi zůstali v původních skupinách. `evaluation.csv` · `group_effects.csv`
+
+Varianta s lokální kresbou srsti rozdělila tři skutečné trénovací skupiny. Z 1 902 zrušených vztahů bylo pouze 222 chybných, takže ARI kleslo o 0,03268. Na soutěži navrhla jedno rozdělení, které původní přímé lokální shody znovu spojily. Kontrola s MiewID ani shoda obou metod na soutěži žádné rozdělení nepřijaly. Samostatné soutěžní CSV jsme proto nevytvářeli. `options.csv`
+
+Pro každý z 39 rysů s dostatkem bočních fotek vzniklo 24 čistých skupin a stejný počet skupin s výměnou části snímků za vizuálně podobného jedince. Práh pocházel vždy z čistých skupin jiných identit. Pro smíšený panel zbývalo deset kalibračních rysů. Na jeho 696 čistých kontrolách globální metoda chybně přijala 54 rozdělení. U 442 uměle smíšených kontrol přijala 19 rozdělení. Zřetelné rozdíly ve vzhledu mohou nastat i uvnitř jedné identity. `thresholds.csv` · `controls.csv` · `simulations.csv`
+
+Dodatečně jsme každé stabilní rozdělení z pokusu 88 přehráli zvlášť, bez výběru podle obrazového skóre. V soutěži by po obnovení pevných vazeb skutečně něco změnilo 9 z 34 možností v šesti původních shlucích. Jediné rozdělení může přerušit až 1 210 soutěžních vztahů. Na smíšeném panelu vedlo 10 jednotlivých možností k lepšímu ARI a sedm k horšímu. V kalibraci vedlo všech devět skutečně působících možností ke zhoršení. Možnosti se v rámci stejné skupiny překrývají. Tato diagnostika používá známé identity pouze k vysvětlení výsledků. `individual_effects.csv` · [Protokol](protokol.md) · [Výpočet](../lynx_group_separation.py)

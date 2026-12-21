@@ -1,0 +1,7 @@
+# Ověření identity mloka podle nejlepší galerijní shody
+
+Ani jeden práh splňující minimální počet snímků nedosáhl požadované přesnosti 99,5 %. I při požadavku alespoň 80 odpovídajících míst a náskoku alespoň 24 míst před druhou identitou bylo 18 ze 435 přijatých přiřazení chybných. Jde o výsledky ze šesti rozdělení každé poloviny, v nichž se dotazované fotky mohou opakovat. Při kalibraci zvlášť měla jedna polovina 234 správných přiřazení z 242 a druhá 183 ze 193. `calibration.csv` · `gallery_votes.csv`
+
+V soutěžní skupině 52 fotek vykazovaly dva snímky výrazné shody se dvěma různými známými jedinci. V označených datech jsme simulovali i přítomnost jedinců chybějících v galerii. Část opakovaně fotografovaných mloků dodala po jedné referenční fotce, hřbetní snímky z druhé poloviny sloužily jako další galerie. Přenos pravidla se hodnotil na opačné polovině. Tímto pokusem jsme ověřovali maximální skóre pro identitu. Samostatnou spolehlivost více potvrzujících referencí stejného jedince jsme neměřili. [Protokol](protokol.md) · [Výpočet](../salamander_anchor_split.py)
+
+Vybrané pravidlo nepřijalo žádnou identitu. V 81 kontrolách původních skupin, 384 uměle vytvořených skupin 52 vizuálně blízkých fotek, 282 skupinách s přidanými cizími snímky a 53 čistých skupinách nezměnilo žádné přiřazení. Stejné skupiny jsme vyhodnotili s požadavkem na dvě i tři potvrzené identity. Soutěžní predikce se v obou případech přesně shoduje s dosavadní. Odevzdání by zopakovalo stejný výsledek. `control_groups.csv` · `test_groups.csv`

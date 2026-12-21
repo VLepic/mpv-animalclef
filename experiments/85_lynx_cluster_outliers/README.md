@@ -1,0 +1,7 @@
+# Riziko odpojení jednoho snímku od větší skupiny rysů
+
+Ani jeden kalibrovaný model nesplnil podmínky pro odpojení fotografie. Mezi deseti nejvýše hodnocenými kalibračními skupinami by lokální model správně odstranil 356 z 601 přerušených vztahů. Zbývajících 245 vztahů patřilo skutečně stejnému jedinci. Globální model by v prvních deseti správně odstranil 108 z 568 vztahů. Přínos zůstal v obou případech omezený na dva správně rozpoznané jedince. `calibration_candidates.csv`
+
+V každé z identitně oddělených trénovací a kalibrační části vzniklo 600 simulací, z toho 200 čistých. V kalibraci bylo podle globálních vektorů hodnotitelných 588 skupin a podle lokálních bodů 569. Chybějící hodnocení vyplývá z počtu použitelných fotek stejného boku. K přijetí rozhodnutí jsme požadovali nejméně 95 % správně zrušených vztahů, alespoň tři správně rozpoznané cizí identity a zásah nejvýše do čtyř čistých skupin. Výsledná pravidla zachovala všechny skupiny v obou starších holdoutech, nových panelech i soutěži. `episodes.csv` · `thresholds.csv` · `evaluation.csv`
+
+Na celém novém panelu 946 fotek bylo ve skutečnosti 14 309 ze 14 312 chybně spojených vztahů ve skupinách o alespoň osmi snímcích. Takové skupiny poskytují prostor pro zlepšení, ale slabší podobnost srsti k ostatním fotkám skupiny často provází i skutečného člena. Dělení jsme do rysího kandidáta nezahrnuli. [Protokol](protokol.md) · [Výpočet](../lynx_cluster_outliers.py) · `../84_lynx_full_panel/mixed_parent.csv`

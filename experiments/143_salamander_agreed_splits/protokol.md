@@ -1,0 +1,7 @@
+# Opatrné rozpojení mločích skupin při shodě tří popisů těla
+
+Ponecháme původní skupiny z úplného postupu 142. Zvažujeme pouze čistě hřbetní nebo pravostranné skupiny se 2 až 12 snímky. Pár uvnitř skupiny ponecháme spolu, pokud ho spolu ponechal alespoň jeden ze tří dříve vyhodnocených modelů (žluté skvrny, tělo se skvrnami, tělo se skvrnami a LoRA). Jako kontrolu vyzkoušíme samotný adaptovaný model. Spojené komponenty zachovají také nepřímou vazbu. Stejně chráníme dvojice s dostatečným počtem přímých geometrických shod pigmentu a páry podpořené místní registrací masky. Pro registraci použijeme stejné skóre Dice jako metoda 49.
+
+Před vyhodnocením stanovujeme mřížku pro ochranu vztahů. Mez počtu shod bude 2, 4, 8, 12 nebo 24. Přímou registrovanou vazbu ochráníme při Dice alespoň 0,15, 0,30 nebo 0,50. Kontrolou je vypnutí ochrany pomocí registrace. Na samostatné kalibrační sadě vybereme nastavení s nejvíce správně odstraněnými vztahy při nejméně 95 % přesnosti, zásahu ve třech skupinách a kladném přírůstku ARI. Při shodě zvolíme nejpřísnější ochranu. Pokud žádné nevyhoví, daný model předpoví původní rozdělení.
+
+Na úplných panelech 142 a původním holdoutu musí hlavní pravidlo na každé sadě zlepšit ARI při nejméně 95 % správných řezů a v podmnožině mimo galerii neztratit ARI. Pro případný soutěžní soubor musí všechny tři kalibrace potvrdit stejný řez a rozsah skupiny i počet odstraněných párů musí odpovídat ověřeným případům. Tento experiment míří na oddělení nesprávně spojených fotografií v již vybudovaných skupinách.

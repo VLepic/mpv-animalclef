@@ -1,0 +1,5 @@
+# Společné ARI a závislost na předchozím odevzdání
+
+Na dvou úplných sadách velikosti soutěže z pokusu 146 prověříme většinové změny společně s rysy, želvami a ještěry z měření 137. U rysů i želv porovnáme obě dostupné silné predikce. Použijeme oba 946snímkové rysí panely, oba 500snímkové želví a oba 274snímkové ještěří. Ještěří opakované odchyty pocházejí od jiného druhu. U každé sestavy dopočítáme skutečné společné ARI čtyř druhů.
+
+Pokud předchozí mločí varianta 107 na Kagglu nezlepší výchozí odevzdání, přeneseme do 63 pouze ty většinově schválené komponenty, které mají v obou výchozích seskupeních přesně shodné členství pro každou jejich fotku. Pokud 107 uspěje, rodičem mohou být všechny její skupiny. Ověříme tyto dvě cesty na označených i soutěžních fotografiích. Pro odhad citlivosti veřejného skóre provedeme pro každou velikost 128 pevných náhodných výběrů 25 %, 50 % a 75 % snímků každého druhu. Změnu budeme počítat ze stejných vybraných snímků pro obě porovnávané predikce. Veřejný test má skryté složení; vybrané podíly jsou scénáře.

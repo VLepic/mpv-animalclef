@@ -1,0 +1,7 @@
+# Želví panel podle četnosti fotografií v jednotlivých dnech
+
+Připravené sloučení podle vzhledu a data zvýšilo ARI z **0,88502 na 0,89187**. Čtyři sloučení přidala 24 správných a pět chybných párů. Přínos se týkal tří želv. I při vynechání kteréhokoli jednoho zvířete zůstal přírůstek nejméně +0,00138. `season_evaluation.csv` · `season_merges.csv`
+
+Použili jsme 500 odložených fotografií z 36 dnů a 87 jedinců, mezi snímky bylo 1 795 skutečných párů stejného jedince. Fotografie jsou odlišné od tří předchozích 500snímkových panelů. Všech 87 jedinců se ale vyskytlo na jiných fotkách v řidším panelu. Některé fotografie směly sloužit jako historická reference pro pozdější období. Vybírali jsme po jednotlivých setkáních, maximálně pět fotek jedné želvy za den. Kvůli počtu dostupných fotek jsme oproti soutěžnímu rozložení přesunuli kvótu 31 snímků mezi dny. Výběr proto soutěžní četnosti pouze přibližuje. `photos.csv` · `dates.csv`
+
+Na těchto 500 snímcích jsme přepočítali celý postup včetně dvou průchodů HardNetu, tělové LoRA a sezónního shlukování. Dodatečná identifikace podle místní kresby z pokusu 94 správně přiřadila 29/29 přijatých hlasů při použití jednoho referenčního dne a 46/46 při dvou dnech. Žádný hlas nevedl k dalšímu sloučení nebo rozdělení přirozené skupiny. Tento čtvrtý panel podporuje odevzdání 75 a zároveň ukazuje, že na fotkách vybraných po celých setkáních může přibýt i několik chybných spojení. `evaluation.csv` · [Protokol](protokol.md) · [Výběr a výpočet](../turtle_capture_bouts.py)

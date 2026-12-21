@@ -1,0 +1,9 @@
+# Diagnostika po prvním přehrání 75 a 172
+
+Po zjištění nulového počtu změn v obou skutečných základech přidáváme dvě popisné studie s nezměněným hlavním pravidlem. U přirozených skupin porovnáme počty vazeb a jejich chyby bez požadavku stejného odhadovaného boku, bez tělového filtru a bez obou filtrů. Vyhodnotíme také chyby samotného nahého skóre, včetně skupin s jedinou lokální shodou, a zhodnotíme původ známých chybných propojení.
+
+Pro nový místní úkol rozdělíme celou 500snímkovou populaci na dvě skutečná období podle mediánu seřazených odlišných dat. Každé období nezávisle shlukujeme pomocí přímé tělové LoRA pokusu 60, průměrné vazby, historického prahu 0,445 a nulové váhy galerie. Jeden uzel je skupina odhadnutá v jednom období. Žádné původní skupiny 75/172, jejich hranice ani jejich identifikátory do tohoto shlukování nevstupují. Měříme přenos mezi obdobími i změny uvnitř období, porušení srovnatelnosti stran a skutečné chyby při přenosu místních obrazových důkazů na celé skupiny.
+
+Tyto dvě diagnostiky doplňujeme po zobrazení výsledků primární studie. Před jejich výpočtem zde uzamykáme varianty a podmínky, které lze následně hodnotit samostatně.
+
+Jako další samostatnou diagnostiku vyzkoušíme odlišný detektor a binární deskriptor AKAZE-MLDB na hlavě rozšířené na 384 px, s prahem detektoru 0,0005 a nejvýše 180 prostorovými body. Mezi všemi dvojicemi splňujícími již zafixovaný odhad stejného boku a souhlas obou tělových podobností změříme vzájemné poměrové přiřazení deskriptorů v Hammingově vzdálenosti s poměrem 0,8 v obou směrech. Po opětovném přepočtu do souřadnic 192 px vyžadujeme nejméně pět různých kotev a starý samostatný test nejméně dvou plošek mimo ně. Pravidlo skupin přehrajeme s AKAZE i se sjednocením dvou detektorů. Jedna dvojice fotografií se při sjednocení vždy počítá pouze jednou.

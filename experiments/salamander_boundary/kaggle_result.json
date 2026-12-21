@@ -1,0 +1,11 @@
+{
+  "ref": 58883188,
+  "fileName": "submission_salamander_boundary.csv",
+  "date": "2026-11-25T11:09:19.693000",
+  "status": "SubmissionStatus.COMPLETE",
+  "publicScore": "0.76965",
+  "baseline_submission_id": 58881112,
+  "baseline_public_score": "0.76675",
+  "public_delta": "0.00290",
+  "downloaded_sha256": "e3710b8a00e43cd10797c1539d879e24dcc72e66c1647c6590d713ebf3b6c89f"
+}

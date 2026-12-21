@@ -1,0 +1,410 @@
+{
+  "001": {
+    "accept_candidate": true
+  },
+  "002": {
+    "accept_candidate": true
+  },
+  "003": {
+    "accept_candidate": true
+  },
+  "004": {
+    "accept_candidate": true
+  },
+  "005": {
+    "accept_candidate": true
+  },
+  "006": {
+    "accept_candidate": true
+  },
+  "007": {
+    "accept_candidate": true
+  },
+  "008": {
+    "accept_candidate": true
+  },
+  "009": {
+    "accept_candidate": true
+  },
+  "010": {
+    "accept_candidate": true
+  },
+  "011": {
+    "accept_candidate": true
+  },
+  "012": {
+    "accept_candidate": true
+  },
+  "013": {
+    "accept_candidate": true
+  },
+  "014": {
+    "accept_candidate": true
+  },
+  "015": {
+    "accept_candidate": true
+  },
+  "016": {
+    "accept_candidate": true
+  },
+  "017": {
+    "accept_candidate": true
+  },
+  "018": {
+    "accept_candidate": true
+  },
+  "019": {
+    "accept_candidate": true
+  },
+  "020": {
+    "accept_candidate": true
+  },
+  "021": {
+    "accept_candidate": true
+  },
+  "022": {
+    "accept_candidate": false,
+    "reason": "color proposal extends beyond visible yellow pigmentation"
+  },
+  "023": {
+    "accept_candidate": true
+  },
+  "024": {
+    "accept_candidate": true
+  },
+  "025": {
+    "accept_candidate": true
+  },
+  "026": {
+    "accept_candidate": true
+  },
+  "027": {
+    "accept_candidate": true
+  },
+  "028": {
+    "accept_candidate": true,
+    "reject": [
+      [
+        [
+          170,
+          181
+        ],
+        [
+          310,
+          146
+        ],
+        [
+          383,
+          175
+        ],
+        [
+          383,
+          228
+        ],
+        [
+          167,
+          228
+        ]
+      ]
+    ]
+  },
+  "029": {
+    "accept_candidate": true
+  },
+  "030": {
+    "accept_candidate": true
+  },
+  "031": {
+    "accept_candidate": true
+  },
+  "032": {
+    "accept_candidate": true
+  },
+  "033": {
+    "accept_candidate": true
+  },
+  "034": {
+    "accept_candidate": true
+  },
+  "035": {
+    "accept_candidate": true
+  },
+  "036": {
+    "accept_candidate": true
+  },
+  "037": {
+    "accept_candidate": true
+  },
+  "038": {
+    "accept_candidate": true,
+    "reject": [
+      [
+        [
+          218,
+          138
+        ],
+        [
+          383,
+          114
+        ],
+        [
+          383,
+          168
+        ],
+        [
+          218,
+          169
+        ]
+      ]
+    ]
+  },
+  "039": {
+    "accept_candidate": true
+  },
+  "040": {
+    "accept_candidate": true
+  },
+  "041": {
+    "accept_candidate": true
+  },
+  "042": {
+    "accept_candidate": true
+  },
+  "043": {
+    "accept_candidate": true,
+    "reject": [
+      [
+        [
+          59,
+          296
+        ],
+        [
+          120,
+          282
+        ],
+        [
+          133,
+          340
+        ],
+        [
+          58,
+          340
+        ]
+      ]
+    ]
+  },
+  "044": {
+    "accept_candidate": true
+  },
+  "045": {
+    "accept_candidate": false,
+    "reason": "color proposal extends beyond visible yellow pigmentation"
+  },
+  "046": {
+    "accept_candidate": true,
+    "reject": [
+      [
+        [
+          244,
+          22
+        ],
+        [
+          326,
+          8
+        ],
+        [
+          355,
+          30
+        ],
+        [
+          314,
+          58
+        ],
+        [
+          265,
+          70
+        ]
+      ]
+    ]
+  },
+  "047": {
+    "accept_candidate": true
+  },
+  "048": {
+    "accept_candidate": true
+  },
+  "049": {
+    "accept_candidate": true
+  },
+  "050": {
+    "accept_candidate": true
+  },
+  "051": {
+    "accept_candidate": true
+  },
+  "052": {
+    "accept_candidate": true,
+    "reject": [
+      [
+        [
+          34,
+          33
+        ],
+        [
+          104,
+          94
+        ],
+        [
+          97,
+          130
+        ],
+        [
+          41,
+          74
+        ]
+      ]
+    ]
+  },
+  "053": {
+    "accept_candidate": true
+  },
+  "054": {
+    "accept_candidate": true,
+    "reject": [
+      [
+        [
+          35,
+          37
+        ],
+        [
+          104,
+          94
+        ],
+        [
+          96,
+          130
+        ],
+        [
+          42,
+          70
+        ]
+      ]
+    ]
+  },
+  "055": {
+    "accept_candidate": true
+  },
+  "056": {
+    "accept_candidate": true
+  },
+  "057": {
+    "accept_candidate": true
+  },
+  "058": {
+    "accept_candidate": true
+  },
+  "059": {
+    "accept_candidate": true,
+    "reject": [
+      [
+        [
+          0,
+          16
+        ],
+        [
+          71,
+          16
+        ],
+        [
+          75,
+          59
+        ],
+        [
+          0,
+          55
+        ]
+      ]
+    ]
+  },
+  "060": {
+    "accept_candidate": true,
+    "reject": [
+      [
+        [
+          89,
+          0
+        ],
+        [
+          149,
+          0
+        ],
+        [
+          148,
+          21
+        ],
+        [
+          89,
+          24
+        ]
+      ]
+    ]
+  },
+  "061": {
+    "accept_candidate": true
+  },
+  "062": {
+    "accept_candidate": true
+  },
+  "063": {
+    "accept_candidate": true
+  },
+  "064": {
+    "accept_candidate": true
+  },
+  "065": {
+    "accept_candidate": true
+  },
+  "066": {
+    "accept_candidate": true
+  },
+  "067": {
+    "accept_candidate": true,
+    "reject": [
+      [
+        [
+          0,
+          227
+        ],
+        [
+          32,
+          195
+        ],
+        [
+          59,
+          230
+        ],
+        [
+          28,
+          274
+        ],
+        [
+          0,
+          280
+        ]
+      ]
+    ]
+  },
+  "068": {
+    "accept_candidate": true
+  },
+  "069": {
+    "accept_candidate": true
+  },
+  "070": {
+    "accept_candidate": false,
+    "reason": "color proposal extends beyond visible yellow pigmentation"
+  },
+  "071": {
+    "accept_candidate": true
+  }
+}

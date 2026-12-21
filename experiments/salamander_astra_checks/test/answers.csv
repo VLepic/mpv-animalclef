@@ -1,0 +1,5 @@
+mode,case,decision,reason
+pair,1,UNCERTAIN,"Both show a speckled right post-eye patch, but A’s dorsal angle obscures the lower edge where B shows a notch."
+pair,2,REJECT,"A’s right post-eye patch has a rounded lower edge. B’s has a projecting yellow lobe beside a deep black notch on the same visible edge."
+pair,3,CONFIRM,"Both show the same two rows of dark pits in the oblong right post-eye patch, with a triangular neck spot just behind it and an oval yellow spot below."
+context,3,VETO,"On the same side of the head, B2’s yellow gland patch has a deep notch in its rear edge and sparse, coarse black spots. A2’s patch has a rounded rear edge and much finer, denser spots."
